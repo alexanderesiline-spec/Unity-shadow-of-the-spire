@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cs text
+*.asmdef text
+*.asset text
+*.meta text
+*.json text
+*.png binary
+*.wav binary
